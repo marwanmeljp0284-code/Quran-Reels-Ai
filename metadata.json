@@ -1,0 +1,6 @@
+{
+  "name": "Quran Reels AI",
+  "description": "Create beautiful Islamic short videos automatically with custom nature background, elegant Quran recitation and beautiful Arabic typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
